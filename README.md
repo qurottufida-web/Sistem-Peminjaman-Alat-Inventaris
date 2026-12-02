@@ -10,8 +10,11 @@ Aplikasi web untuk mendigitalisasi proses peminjaman alat dan inventaris sekolah
 ## Screenshot & Demo Video
 
 ### Tampilan Aplikasi
-![Dashboard Utama](./screenshots/dashboard.png)
-![Form Peminjaman Alat](./screenshots/peminjaman.png)
+### Tampilan Aplikasi
+
+<img width="1917" height="897" alt="Form Peminjaman Alat" src="https://github.com" />
+
+<img width="1917" height="998" alt="Dashboard Utama" src="https://github.com" />
 
 ### Video Tutorial Penggunaan
 [Tonton Video Tutorial SIPADU](./video-tutorial.mp4)
