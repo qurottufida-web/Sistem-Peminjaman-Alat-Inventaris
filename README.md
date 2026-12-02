@@ -13,7 +13,6 @@ Aplikasi web untuk mendigitalisasi proses peminjaman alat dan inventaris sekolah
 <img width="1917" height="738" alt="form-peminjaman" src="https://github.com/user-attachments/assets/3fb66c22-62bc-49fd-916a-5f340cedfc55" />
 
 ### Dashboard Utama
-![Uploading dashboard.png…]()
 <img width="1917" height="717" alt="dashboard" src="https://github.com/user-attachments/assets/9e0ebe2f-b3e9-47d8-835e-19b6d9379377" />
 
 
@@ -43,9 +42,9 @@ Aplikasi web untuk mendigitalisasi proses peminjaman alat dan inventaris sekolah
 ## Akun Demo
 | Role | Email | Password |
 |------|-------|----------|
-| Admin | admin@smkn5solo.sch.id | password |
-| Petugas | petugas@smkn5solo.sch.id | password |
-| Siswa | siswa1@sipadu.test | password |
+| Admin | admin@smkn5solo.sch.id | .... |
+| Petugas | petugas@smkn5solo.sch.id | .... |
+| Siswa | siswa1@sipadu.test | .... |
 
 ## Demo Live
 Berjalan di lingkungan server lokal (belum di-deploy ke domain publik).
