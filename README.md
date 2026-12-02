@@ -7,17 +7,11 @@ Aplikasi web untuk mendigitalisasi proses peminjaman alat dan inventaris sekolah
 - MySQL (Database)
 - HTML, CSS, JavaScript (Frontend)
 
-## Screenshot & Demo Video
+## Screenshot
 
-### Tampilan Aplikasi
-### Tampilan Aplikasi
+![Form Peminjaman Alat](https://github.com)
 
-<img width="1917" height="897" alt="Form Peminjaman Alat" src="https://github.com" />
-
-<img width="1917" height="998" alt="Dashboard Utama" src="https://github.com" />
-
-### Video Tutorial Penggunaan
-[Tonton Video Tutorial SIPADU](./video-tutorial.mp4)
+![Dashboard Utama](https://github.com)
 
 ## Cara Menjalankan
 1. Clone repository ini ke komputer lokal:
@@ -36,4 +30,4 @@ Aplikasi web untuk mendigitalisasi proses peminjaman alat dan inventaris sekolah
 Berjalan di lingkungan server lokal (belum di-deploy ke domain publik).
 
 ## Portofolio Lengkap
-Lihat detail lengkap proyek ini, termasuk Jurnal Keputusan dan dokumentasi karya lainnya di [BuktiKarya](https://buktikarya.id/contributors/fida-qurottu-aini)
+Lihat detail lengkap proyek ini dan dokumentasi karya lainnya di [BuktiKarya](https://buktikarya.id/contributors/fida-qurottu-aini)
