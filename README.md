@@ -42,8 +42,8 @@ Aplikasi web untuk mendigitalisasi proses peminjaman alat dan inventaris sekolah
 ## Akun Demo
 | Role | Email | Password |
 |------|-------|----------|
-| Admin | admin@smkn5solo.sch.id | .... |
-| Petugas | petugas@smkn5solo.sch.id | .... |
+| Admin | admin@contoh.invalid | .... |
+| Petugas | petugas@contoh.invalid | .... |
 | Siswa | siswa1@sipadu.test | .... |
 
 ## Demo Live
